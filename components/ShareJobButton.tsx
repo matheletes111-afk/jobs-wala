@@ -158,7 +158,8 @@ export default function ShareJobButton({
         <span
           role="status"
           aria-live="polite"
-          className="pointer-events-none absolute -top-8 right-0 z-50 whitespace-nowrap rounded-md bg-slate-900 px-2 py-0.5 text-[10px] font-semibold text-white shadow-md"
+          style={{ color: "#ffffff" }}
+          className="pointer-events-none absolute -top-8 right-0 z-50 whitespace-nowrap rounded-md bg-emerald-600 px-2 py-0.5 text-[10px] font-bold shadow-sm"
         >
           Copied!
         </span>
